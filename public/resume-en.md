@@ -43,7 +43,7 @@ Sole maintainer of a live iOS/Android webtoon platform.
 *🔗 [iOS App Store](https://apps.apple.com/us/app/lokma-webtoon/id1643417039) • [Google Play](https://play.google.com/store/apps/details?id=com.lokmastudio.android) • [lokmastudio.com](https://lokmastudio.com)*
 
 ### Slough / Slough Align — Backend & AI Developer
-*Dec 2025 – Present | Central Makeus Challenge → Contract (SoftSquared/Gridge)*
+*Dec 2025 – May 2026 | Central Makeus Challenge → Contract (SoftSquared/Gridge)*
 
 Two AI Slack tools for SoftSquared (Gridge): Slough answers employees from a leader's Slack history; Slough Align turns CEO townhalls into alignment quizzes. Built in the CMC accelerator, continued as paid contract work.
 
