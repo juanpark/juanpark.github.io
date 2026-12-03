@@ -194,7 +194,8 @@ Strong technical writing skills demonstrated through architecture decision docum
 
 **Key Experience:**
 - **Republic of Korea Air Force — Interpreter Officer** (2006–2009): Liaison for foreign military officials during international exercises and Seoul ADEX. Delivered real-time translations of technical briefings.
-- **Executive & Operations Roles** (2011–2023): Executive Director managing ~60 staff; oversaw compliance, operations, and international collaboration. Consultant and Freelance interpreter for defense, medical, and tech exhibitions (KINTEX, COEX).
+- **Consulting & Freelance Interpreting** (2011–2019): Consultant and freelance interpreter for defense, medical, and tech exhibitions (KINTEX, COEX).
+- **COLAT — Director** (Feb 2019 – May 2025): Managed ~60 staff; oversaw compliance, operations, and international collaboration.
 
 **Transferable Skills:** Cross-functional communication, stakeholder management, documentation, operations under pressure, bilingual technical facilitation.
 
