@@ -46,7 +46,7 @@ iOS/Android 웹툰 플랫폼의 프로덕션 운영 전반 단독 담당
 *🔗 [iOS App Store](https://apps.apple.com/us/app/lokma-webtoon/id1643417039) • [Google Play](https://play.google.com/store/apps/details?id=com.lokmastudio.android) • [lokmastudio.com](https://lokmastudio.com)*
 
 ### Slough / Slough Align — 백엔드 & AI 개발자
-*2025.12 – 현재 | Central Makeus Challenge → 계약 개발 (SoftSquared/Gridge)*
+*2025.12 – 2026.05 | Central Makeus Challenge → 계약 개발 (SoftSquared/Gridge)*
 
 SoftSquared(Gridge) 의뢰로 개발한 슬랙 기반 AI 툴. CMC 액셀러레이터 프로젝트로 시작해 유료 계약 개발로 확장.
 
