@@ -143,10 +143,14 @@ Access/Refresh Token 기반 인증 구조 설계 및 CORS, 502, 세션 충돌 �
 
 ---
 
-## 자격사항
+## 자격 및 수상
 
+**자격증**
 - Claude Certified Architect – Foundations (CCA-F) — Anthropic Education (2026)
 - AWS Certified Cloud Practitioner (2025)
+
+**수상**
+- 멋쟁이사자처럼 2026 AI 바이브톤 — 테크리드 (2026.09), 대상
 - Central Makeus Challenge (CMC) — 1기 부울경 코호트, 개발 파트 (2025.12 – 2026.03), 우수상
 
 ---

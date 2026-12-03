@@ -33,3 +33,7 @@ dist-ssr
 .env.local
 .env.*.local
 .vercel
+
+# Local working material (not for publication; 263MB of binaries)
+reference/
+.playwright-mcp/

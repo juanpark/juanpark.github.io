@@ -59,6 +59,7 @@ export default function Header({ onCVClick }) {
           <a href="#experience" onClick={() => setMenuOpen(false)}>experience</a>
           <a href="#projects" onClick={() => setMenuOpen(false)}>projects</a>
           <a href="#certifications" onClick={() => setMenuOpen(false)}>cert</a>
+          <a href="#awards" onClick={() => setMenuOpen(false)}>awards</a>
           <a href="#code" onClick={() => setMenuOpen(false)}>code</a>
           <a href="#blog" onClick={() => setMenuOpen(false)}>blog</a>
           <button onClick={() => { onCVClick(); setMenuOpen(false); }} className="nav-cv-btn">cv</button>

@@ -113,10 +113,14 @@ Transitioned into backend engineering from management and international communic
 
 ---
 
-## Certifications
+## Certifications & Awards
 
+**Certifications**
 - Claude Certified Architect – Foundations (CCA-F) — Anthropic Education (2026)
 - AWS Certified Cloud Practitioner (2025)
+
+**Awards**
+- 멋쟁이사자처럼 2026 AI 바이브톤 (AI Vibethon) — Grand Prize (대상), tech lead (Sep 2026)
 - Central Makeus Challenge (CMC) — 1st BUG Cohort, Developer Track (Dec 2025 – Mar 2026), Excellence Award (우수상)
 
 ---

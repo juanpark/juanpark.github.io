@@ -57,6 +57,20 @@ export default function CodeProfiles() {
           </p>
           <p className="cert-label">Amazon Web Services Training and Certification (2025)</p>
         </div>
+      </section>
+
+      {/* Awards Section */}
+      <section id="awards" className="code-profiles-section">
+        <h2>Awards</h2>
+        <p className="section-subtitle">
+          Hackathon &amp; competition placements
+        </p>
+
+        <div className="card">
+          <p className="cert-label" style={{ fontWeight: 'bold', fontSize: '1.1rem', marginBottom: '0.5rem' }}>멋쟁이사자처럼 2026 AI 바이브톤</p>
+          <p className="cert-label">Grand Prize (대상) — Tech Lead</p>
+          <p className="cert-label">LIKELION AI Vibethon (Sep 2026)</p>
+        </div>
 
         <div className="card">
           <p className="cert-label" style={{ fontWeight: 'bold', fontSize: '1.1rem', marginBottom: '0.5rem' }}>Central Makeus Challenge (CMC)</p>
