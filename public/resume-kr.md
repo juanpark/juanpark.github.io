@@ -46,7 +46,7 @@ iOS/Android 웹툰 플랫폼의 프로덕션 운영 전반 단독 담당
 *🔗 [iOS App Store](https://apps.apple.com/us/app/lokma-webtoon/id1643417039) • [Google Play](https://play.google.com/store/apps/details?id=com.lokmastudio.android) • [lokmastudio.com](https://lokmastudio.com)*
 
 ### Slough / Slough Align — 백엔드 & AI 개발자
-*2025.12 – 2026.05 | Central Makeus Challenge → 계약 개발 (SoftSquared/Gridge)*
+*SoftSquared(Gridge) 계약 개발 2026.03 – 2026.05 | CMC 프로젝트 2025.12 – 2026.03*
 
 SoftSquared(Gridge) 의뢰로 개발한 슬랙 기반 AI 툴. CMC 액셀러레이터 프로젝트로 시작해 유료 계약 개발로 확장.
 
@@ -151,7 +151,7 @@ Access/Refresh Token 기반 인증 구조 설계 및 CORS, 502, 세션 충돌 �
 
 **수상**
 - 멋쟁이사자처럼 2026 AI 바이브톤 — 테크리드 (2026.09), 대상
-- Central Makeus Challenge (CMC) — 1기 부울경 코호트, 개발 파트 (2025.12 – 2026.03), 우수상
+- Central Makeus Challenge (CMC) — 1기 부울경 코호트, 개발 파트, 팀 Slough.ai (2025.12 – 2026.03), 데모데이 우수상
 
 ---
 

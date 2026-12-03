@@ -7,7 +7,7 @@ juanpark80@gmail.com | [juanpark.github.io](https://juanpark.github.io) | [linke
 
 ## Profile
 
-Backend and infrastructure engineer running production services on AWS and GCP. I maintain Lokma, a live webtoon platform (rebuilding its backend from PHP/Drupal to Spring Boot, maintaining the Flutter apps, cutting infra cost), and build AI Slack tools with Python/FastAPI for an enterprise client (Slough Align).
+Backend and infrastructure engineer running production services on AWS and GCP. I maintain Lokma, a live webtoon platform (rebuilding its backend from PHP/Drupal to Spring Boot, maintaining the Flutter apps, cutting infra cost), and built AI Slack tools with Python/FastAPI for an enterprise client (Slough Align).
 
 Comfortable across Infrastructure as Code (Terraform, Ansible, CloudFormation), Docker/Kubernetes, and CI/CD. I came to engineering from management and international operations, and I'm bilingual in Korean and English.
 
@@ -55,7 +55,7 @@ Solo maintainer of live webtoon platform serving iOS and Android users during or
 *🔗 [iOS App Store](https://apps.apple.com/us/app/lokma-webtoon/id1643417039) • [Google Play](https://play.google.com/store/apps/details?id=com.lokmastudio.android) • [lokmastudio.com](https://lokmastudio.com)*
 
 ### Slough / Slough Align — Backend & AI Developer
-*Dec 2025 – May 2026 | Central Makeus Challenge → Contract (SoftSquared/Gridge)*
+*Contract, SoftSquared (Gridge): Mar 2026 – May 2026 | CMC project: Dec 2025 – Mar 2026*
 
 Two AI Slack tools, built in the CMC accelerator and continued as paid contract work for SoftSquared (Gridge).
 
@@ -220,7 +220,7 @@ Intensive full-stack backend training program (6 months, full-time):
 
 **Certifications:** Claude Certified Architect – Foundations (CCA-F) — Anthropic Education (2026), AWS Certified Cloud Practitioner (2025), Driver's License (Korea)
 
-**Awards:** 멋쟁이사자처럼 2026 AI 바이브톤 — Grand Prize (대상), tech lead (Sep 2026); Central Makeus Challenge — 1st BUG Cohort, Developer Track (Dec 2025 – Mar 2026, Excellence Award / 우수상)
+**Awards:** 멋쟁이사자처럼 2026 AI 바이브톤 — Grand Prize (대상), tech lead (Sep 2026); Central Makeus Challenge — 1st BUG Cohort, Developer Track, team Slough.ai (Dec 2025 – Mar 2026, Excellence Award / 우수상 at Demoday)
 
 **Work Authorization:** Korean citizen
 
