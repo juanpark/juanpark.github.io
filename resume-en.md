@@ -84,23 +84,17 @@ Owned auth and CI/CD for a dual-repo full-stack app.
 
 *🔗 [Full project details](https://juanpark.github.io) • [Backend Repo](https://github.com/LionPay-LikeLion/jobdam) • [Frontend Repo](https://github.com/LionPay-LikeLion/jobdam-frontend)*
 
-### Additional Projects
+## Customer-Facing & Organizational Leadership
 
-**KnockSea** (DevOps automation), **Used Lion** (first deployment) - See detailed case studies at [juanpark.github.io](https://juanpark.github.io)
+Nearly twenty years translating technology into customers' language — interpreting technical briefings as a military officer, handling international clients at defense and medical trade shows, and running a 60-person organization where I won the customers myself.
 
----
+**COLAT — Executive Director** (Feb 2019 – May 2025): Led a 60-person education company. Drove new customer acquisition by personally delivering technical presentations to prospective clients. Owned compliance, process design, and international partnerships.
 
-## Earlier Career
+**Consulting & Technical Interpreting** (2011–2019): Technical interpreter and consultant for defense, medical, and technology exhibitions (KINTEX, COEX). Supported technical negotiations between overseas vendors and Korean enterprises.
 
-Transitioned into backend engineering from management and international communication roles.
+**Republic of Korea Air Force — Interpreter Officer** (2006–2009): Liaison for foreign military officials during multinational exercises and Seoul ADEX. Delivered real-time interpretation of technical briefings.
 
-**Republic of Korea Air Force — Interpreter Officer** (2006–2009): Liaison for foreign military officials during international exercises and Seoul ADEX. Delivered real-time translations of technical briefings.
-
-**Consulting & Freelance Interpreting** (2011–2019): Consultant and freelance interpreter for defense, medical, and tech exhibitions (KINTEX, COEX).
-
-**COLAT — Director** (Feb 2019 – May 2025): Managed ~60 staff; oversaw compliance, operations, and international collaboration.
-
-**Transferable Skills:** Cross-functional communication, stakeholder management, technical documentation, operations under pressure.
+**Core Strengths:** Bilingual KR/EN technical communication, from engineer to C-suite · Translating customer requirements into technical scope · Organizational leadership (~60 staff, 6 years)
 
 ---
 
