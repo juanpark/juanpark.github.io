@@ -1,4 +1,14 @@
 LinkedIn About Section
 =======================
 
-Career transitioned from business to software engineering, combining business sense with technical execution. Currently maintaining a live webtoon platform solo (Flutter, Drupal, GCP/Kubernetes), while actively building DevOps and backend engineering skills through hands-on projects. Comfortable debugging production systems, writing Infrastructure as Code, and learning independently.
+Backend and infrastructure engineer, bilingual in Korean and English. For nearly twenty years I worked between technical teams and their customers before I started building the systems myself.
+
+I served as an interpreter officer in the ROK Air Force, interpreting technical briefings during multinational exercises and Seoul ADEX. From 2011 to 2019 I consulted and interpreted at defense, medical and technology exhibitions. From 2019 to 2025 I ran a 60-person education organization as Executive Director, where new customers came from technical presentations I gave myself.
+
+Over the past two years I have built a webtoon platform's backend, migrated from legacy PHP/Drupal to Spring Boot on Cloud Run (43 endpoints, 39 percent infrastructure cost reduction, iOS and Android apps in production), and a Slack based AI tool for enterprise customers in Python/FastAPI with RAG pipelines and an MCP server. Infrastructure as code in Terraform, Ansible and CloudFormation, CI/CD on Docker and Kubernetes.
+
+Claude Certified Architect - Foundations, AWS Certified Cloud Practitioner.
+
+I am open to solutions engineering, forward deployed and customer facing technical roles, and AI or backend engineering, remote or on site in Gyeongnam. My strength is scoping a customer's problem in their language and then building it.
+
+Portfolio: juanpark.github.io

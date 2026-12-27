@@ -86,7 +86,7 @@ Owned auth and CI/CD for a dual-repo full-stack app.
 
 ## Customer-Facing & Organizational Leadership
 
-Nearly twenty years translating technology into customers' language — interpreting technical briefings as a military officer, handling international clients at defense and medical trade shows, and running a 60-person organization where I won the customers myself.
+For nearly twenty years I worked between technical teams and their customers: interpreting technical briefings as a military officer, handling international clients at defense and medical trade shows, and running a 60-person organization where new customers came from technical presentations I gave myself.
 
 **COLAT — Executive Director** (Feb 2019 – May 2025): Led a 60-person education company. Drove new customer acquisition by personally delivering technical presentations to prospective clients. Owned compliance, process design, and international partnerships.
 
