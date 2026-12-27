@@ -188,16 +188,16 @@ Strong technical writing skills demonstrated through architecture decision docum
 
 ---
 
-## Earlier Career
+## Customer-Facing & Organizational Leadership
 
-**Background:** Transitioned into backend engineering from management and international communication roles.
+**Background:** For nearly twenty years I worked between technical teams and their customers: interpreting technical briefings as a military officer, handling international clients at defense and medical trade shows, and running a 60-person organization where new customers came from technical presentations I gave myself.
 
 **Key Experience:**
-- **Republic of Korea Air Force — Interpreter Officer** (2006–2009): Liaison for foreign military officials during international exercises and Seoul ADEX. Delivered real-time translations of technical briefings.
-- **Consulting & Freelance Interpreting** (2011–2019): Consultant and freelance interpreter for defense, medical, and tech exhibitions (KINTEX, COEX).
-- **COLAT — Director** (Feb 2019 – May 2025): Managed ~60 staff; oversaw compliance, operations, and international collaboration.
+- **COLAT — Executive Director** (Feb 2019 – May 2025): Led a 60-person education company. Drove new customer acquisition by personally delivering technical presentations to prospective clients. Owned compliance, process design, and international partnerships.
+- **Consulting & Technical Interpreting** (2011–2019): Technical interpreter and consultant for defense, medical, and technology exhibitions (KINTEX, COEX). Supported technical negotiations between overseas vendors and Korean enterprises.
+- **Republic of Korea Air Force — Interpreter Officer** (2006–2009): Liaison for foreign military officials during multinational exercises and Seoul ADEX. Delivered real-time interpretation of technical briefings.
 
-**Transferable Skills:** Cross-functional communication, stakeholder management, documentation, operations under pressure, bilingual technical facilitation.
+**Core Strengths:** Bilingual KR/EN technical communication, from engineer to C-suite · Translating customer requirements into technical scope · Organizational leadership (~60 staff, 6 years)
 
 ---
 
