@@ -7,7 +7,7 @@ juanpark80@gmail.com | [juanpark.github.io](https://juanpark.github.io) | [linke
 
 ## Profile
 
-Backend and infrastructure engineer running production services on AWS and GCP. I maintain Lokma, a live webtoon platform (rebuilding its backend from PHP/Drupal to Spring Boot, maintaining the Flutter apps, cutting infra cost), and built AI Slack tools with Python/FastAPI for an enterprise client (Slough Align).
+Backend and infrastructure engineer running production services on AWS and GCP. I run Lokma, a live webtoon platform, as its sole engineer: rebuilding the backend from PHP/Drupal to Spring Boot, migrating the Flutter apps, and cutting infra cost. I also built AI Slack tools with Python/FastAPI for an enterprise client (Slough Align).
 
 Comfortable across Infrastructure as Code (Terraform, Ansible, CloudFormation), Docker/Kubernetes, and CI/CD. I came to engineering from management and international operations, and I'm bilingual in Korean and English.
 
@@ -30,10 +30,10 @@ Comfortable across Infrastructure as Code (Terraform, Ansible, CloudFormation), 
 
 ## Experience
 
-### Lokma Studio — Technical Maintainer
+### Lokma Studio — Platform Engineer
 *June 2025 - Present | Remote (Korea)*
 
-Solo maintainer of live webtoon platform serving iOS and Android users during organizational transition.
+Sole engineer on a live webtoon platform serving iOS and Android users through an organizational transition.
 
 - **Backend migration:** Built complete Spring Boot API (43 endpoints) replacing legacy PHP/Drupal backend, deployed on GCP Cloud Run with scale-to-zero
   - 5-layer architecture: Repository → Projection → Mapper → Service → Controller

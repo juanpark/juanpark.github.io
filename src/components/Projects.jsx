@@ -6,11 +6,11 @@ const professional = [
   {
     id: 'lokma',
     title: 'Lokma Webtoon Service',
-    role: 'Technical Maintainer',
-    desc: 'Live iOS/Android webtoon platform — backend, mobile, and infra, maintained solo',
+    role: 'Platform Engineer',
+    desc: 'Live iOS/Android webtoon platform — backend, mobile, and infra, run solo',
     tags: ['Java', 'Spring Boot', 'Flutter', 'GCP', 'Cloud Run', 'Firebase'],
     details: {
-      role: 'Technical Maintainer',
+      role: 'Platform Engineer',
       responsibilities: [
         'Rebuilt the backend as a 43-endpoint Spring Boot API on Cloud Run, replacing the legacy PHP/Drupal stack',
         'Migrated both mobile apps to it (Strangler Fig); now in final testing before release',
@@ -19,7 +19,7 @@ const professional = [
         'Restored the iOS payment module and resolved a production outage from a Kubernetes zone misconfig',
       ],
       tech: ['Java', 'Spring Boot', 'Flutter', 'React', 'TypeScript', 'MySQL', 'GCP Cloud Run', 'Cloud SQL', 'GKE', 'Cloudflare', 'Firebase'],
-      challenges: 'Sole maintainer of a live platform through an org transition: rebuilt the backend from scratch, kept both mobile apps shipping, and cut cloud cost 39%.',
+      challenges: 'Sole engineer on a live platform through an org transition: rebuilt the backend from scratch, kept both mobile apps shipping, and cut cloud cost 39%.',
       links: [
         { label: 'iOS App Store', url: 'https://apps.apple.com/us/app/lokma-webtoon/id1643417039' },
         { label: 'Google Play Store', url: 'https://play.google.com/store/apps/details?id=com.lokmastudio.android' }

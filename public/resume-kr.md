@@ -30,7 +30,7 @@ juanpark80@gmail.com | juanpark.github.io | linkedin.com/in/juanpark80
 
 ## 경력
 
-### Lokma Studio — 기술 운영 담당 (Technical Maintainer)
+### Lokma Studio — 플랫폼 엔지니어 (Platform Engineer)
 *2025.06 – 현재 | 원격 근무*
 
 iOS/Android 웹툰 플랫폼의 프로덕션 운영 전반 단독 담당
