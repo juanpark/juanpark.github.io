@@ -38,7 +38,7 @@ iOS/Android 웹툰 플랫폼의 프로덕션 운영 전반 단독 담당
 - **백엔드:** 두 앱이 쓰던 레거시 PHP/Drupal API를 43개 엔드포인트 Spring Boot API로 재구축해 Cloud Run에서 운영
 - **모바일:** 두 앱을 신규 API로 단계적으로 마이그레이션 (Strangler Fig)하고 2026년 8월 양대 스토어에 정식 출시
 - **어드민:** React/TypeScript 어드민을 구축해 Drupal에서 하던 운영 업무 일부를 이전
-- **비용:** 인프라 비용 39% 절감 ($570 → $347/월)
+- **비용:** 인프라 비용 39% 절감
 - **안정성:** iOS 결제 모듈 복구, Kubernetes 존 설정 오류로 인한 장애 진단·해결
 
 **기술 스택:** Java, Spring Boot, Flutter, React, TypeScript, MySQL, GCP(Cloud Run, Cloud SQL, GKE), Cloudflare, Firebase
