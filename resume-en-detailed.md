@@ -7,7 +7,7 @@ juanpark80@gmail.com | [juanpark.github.io](https://juanpark.github.io) | [linke
 
 ## Profile
 
-Backend and infrastructure engineer running production services on AWS and GCP. I run Lokma, a live webtoon platform, as its sole engineer: rebuilding the backend from PHP/Drupal to Spring Boot, migrating the Flutter apps, and cutting infra cost. I also built AI Slack tools with Python/FastAPI for an enterprise client (Slough Align).
+Backend and infrastructure engineer with production experience on AWS and GCP. I was the sole engineer on Lokma, an iOS/Android webtoon platform, until the service closed in December 2026: I rebuilt the backend from PHP/Drupal to Spring Boot, migrated the Flutter apps, and cut infra cost by 39%. I also built AI Slack tools with Python/FastAPI for an enterprise client (Slough Align).
 
 Comfortable across Infrastructure as Code (Terraform, Ansible, CloudFormation), Docker/Kubernetes, and CI/CD. I came to engineering from management and international operations, and I'm bilingual in Korean and English.
 
@@ -31,20 +31,20 @@ Comfortable across Infrastructure as Code (Terraform, Ansible, CloudFormation), 
 ## Experience
 
 ### Lokma Studio — Platform Engineer
-*June 2025 - Present | Remote (Korea)*
+*June 2025 – December 2026 (service closed) | Remote (Korea)*
 
-Sole engineer on a live webtoon platform serving iOS and Android users through an organizational transition.
+Sole engineer on a webtoon platform serving iOS and Android users, through an organizational transition and up to the close of the service.
 
-- **Backend migration:** Built complete Spring Boot API (43 endpoints) replacing legacy PHP/Drupal backend, deployed on GCP Cloud Run with scale-to-zero
+- **Backend migration:** Built a Spring Boot API (43 endpoints) replacing the legacy PHP/Drupal API behind both apps, deployed on GCP Cloud Run with scale-to-zero
   - 5-layer architecture: Repository → Projection → Mapper → Service → Controller
   - Advisory locking for race conditions (bookmarks, unlocks, FCM tokens)
   - Idempotent endpoints (orders via transaction ID, gifts via INSERT IGNORE)
   - Cloudflare Workers for path-based routing (`/v2/*` → Cloud Run, `/*` → Drupal)
-- **Flutter migration:** Migrated iOS/Android clients to the new API using the Strangler Fig pattern — apps in final testing/polish before release (v1.4.0)
+- **Flutter migration:** Migrated the iOS/Android clients to the new API using the Strangler Fig pattern, released on both stores in August 2026 (v1.4.0) with follow-up releases through v1.4.3
   - UUID → Numeric ID conversion, JSON:API → flat JSON parsing
-  - Both systems running simultaneously with zero downtime
-- **Admin rebuild:** Building a new React/TypeScript admin console (Vite, Tailwind, Shadcn) to replace the remaining Drupal admin
-- **Infrastructure optimization:** Reduced cloud costs from $570/mo to $347/mo (39% reduction); projected $111/mo after Drupal retirement
+  - Ran both systems side by side during the move, with zero downtime
+- **Admin rebuild:** Built a React/TypeScript admin console (Vite, Tailwind, Shadcn) and moved part of daily operations off the Drupal admin
+- **Infrastructure optimization:** Reduced cloud costs from $570/mo to $347/mo (39% reduction)
   - Cloud SQL right-sizing (2 vCPU → 1 vCPU, 200GB → 50GB), deleted unused Redis
   - Vendor audit: canceled SendGrid Marketing ($50/mo), downgraded Zendesk ($44/mo saved)
 - **iOS app recovery:** Restored payment module and resolved dependency conflicts (v1.2.8, v1.2.9)

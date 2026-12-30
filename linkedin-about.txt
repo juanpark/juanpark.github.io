@@ -5,7 +5,7 @@ Backend and infrastructure engineer, bilingual in Korean and English. For nearly
 
 I served as an interpreter officer in the ROK Air Force, interpreting technical briefings during multinational exercises and Seoul ADEX. From 2011 to 2019 I consulted and interpreted at defense, medical and technology exhibitions. From 2019 to 2025 I ran a 60-person education organization as Executive Director, where new customers came from technical presentations I gave myself.
 
-Over the past two years I have built a webtoon platform's backend, migrated from legacy PHP/Drupal to Spring Boot on Cloud Run (43 endpoints, 39 percent infrastructure cost reduction, iOS and Android apps in production), and a Slack based AI tool for enterprise customers in Python/FastAPI with RAG pipelines and an MCP server. Infrastructure as code in Terraform, Ansible and CloudFormation, CI/CD on Docker and Kubernetes.
+From 2025 to 2026 I rebuilt a webtoon platform's backend from legacy PHP/Drupal to Spring Boot on Cloud Run (43 endpoints, 39 percent infrastructure cost reduction) and released its iOS and Android apps on the new API. I also built a Slack based AI tool for enterprise customers in Python/FastAPI with RAG pipelines and an MCP server. Infrastructure as code in Terraform, Ansible and CloudFormation, CI/CD on Docker and Kubernetes.
 
 Claude Certified Architect - Foundations, AWS Certified Cloud Practitioner.
 
