@@ -7,7 +7,7 @@ juanpark80@gmail.com | [juanpark.github.io](https://juanpark.github.io) | [linke
 
 ## Profile
 
-Backend and infrastructure engineer running production services on AWS and GCP. I run Lokma, a live webtoon platform, as its sole engineer: rebuilding the backend from PHP/Drupal to Spring Boot, migrating the Flutter apps, and cutting infra cost. I also built AI Slack tools with Python/FastAPI for an enterprise client.
+Backend and infrastructure engineer with production experience on AWS and GCP. I was the sole engineer on Lokma, an iOS/Android webtoon platform, until the service closed in December 2026: I rebuilt the backend from PHP/Drupal to Spring Boot, migrated the Flutter apps, and cut infra cost by 39%. I also built AI Slack tools with Python/FastAPI for an enterprise client.
 
 Comfortable across Infrastructure as Code (Terraform, Ansible, CloudFormation), Docker/Kubernetes, and CI/CD. I came to engineering from management and international operations, and I'm bilingual in Korean and English.
 
@@ -28,14 +28,14 @@ Comfortable across Infrastructure as Code (Terraform, Ansible, CloudFormation), 
 ## Experience
 
 ### Lokma Studio — Platform Engineer
-*June 2025 - Present | Remote (Korea)*
+*June 2025 – December 2026 (service closed) | Remote (Korea)*
 
-Sole engineer on a live iOS/Android webtoon platform.
+Sole engineer on an iOS/Android webtoon platform.
 
-- **Backend:** Rebuilt it as a 43-endpoint Spring Boot API on Cloud Run, replacing the legacy PHP/Drupal stack
-- **Mobile:** Migrated both apps to the new API (Strangler Fig); now in final testing before release
-- **Admin:** Building a React/TypeScript admin to retire the last of Drupal
-- **Cost:** Cut infrastructure cost 39% (from $570 to $347/mo), heading to $111 once Drupal is gone
+- **Backend:** Rebuilt the legacy PHP/Drupal API behind both apps as a 43-endpoint Spring Boot API on Cloud Run
+- **Mobile:** Migrated both apps to the new API in stages (Strangler Fig) and released them on the App Store and Google Play in August 2026
+- **Admin:** Built a React/TypeScript admin and moved part of daily operations off Drupal
+- **Cost:** Cut infrastructure cost 39% (from $570 to $347/mo)
 - **Reliability:** Restored the iOS payment module and resolved a production outage from a Kubernetes zone misconfig
 
 **Tech:** Java, Spring Boot, Flutter, React, TypeScript, MySQL, GCP (Cloud Run, Cloud SQL, GKE), Cloudflare, Firebase

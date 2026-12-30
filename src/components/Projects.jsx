@@ -7,19 +7,19 @@ const professional = [
     id: 'lokma',
     title: 'Lokma Webtoon Service',
     role: 'Platform Engineer',
-    desc: 'Live iOS/Android webtoon platform — backend, mobile, and infra, run solo',
+    desc: 'iOS/Android webtoon platform: backend, mobile, and infra, run solo until the service closed in December 2026',
     tags: ['Java', 'Spring Boot', 'Flutter', 'GCP', 'Cloud Run', 'Firebase'],
     details: {
       role: 'Platform Engineer',
       responsibilities: [
-        'Rebuilt the backend as a 43-endpoint Spring Boot API on Cloud Run, replacing the legacy PHP/Drupal stack',
-        'Migrated both mobile apps to it (Strangler Fig); now in final testing before release',
-        'Building a React/TypeScript admin to retire the last of Drupal',
-        'Cut infrastructure cost 39% (from $570 to $347/mo), heading to $111 once Drupal is gone',
+        'Rebuilt the legacy PHP/Drupal API behind both apps as a 43-endpoint Spring Boot API on Cloud Run',
+        'Migrated both mobile apps to it in stages (Strangler Fig) and released them on both stores in August 2026',
+        'Built a React/TypeScript admin and moved part of daily operations off Drupal',
+        'Cut infrastructure cost 39% (from $570 to $347/mo)',
         'Restored the iOS payment module and resolved a production outage from a Kubernetes zone misconfig',
       ],
       tech: ['Java', 'Spring Boot', 'Flutter', 'React', 'TypeScript', 'MySQL', 'GCP Cloud Run', 'Cloud SQL', 'GKE', 'Cloudflare', 'Firebase'],
-      challenges: 'Sole engineer on a live platform through an org transition: rebuilt the backend from scratch, kept both mobile apps shipping, and cut cloud cost 39%.',
+      challenges: 'Sole engineer on a production platform through an org transition: rebuilt the backend API from scratch, kept both mobile apps shipping, and cut cloud cost 39%.',
       links: [
         { label: 'iOS App Store', url: 'https://apps.apple.com/us/app/lokma-webtoon/id1643417039' },
         { label: 'Google Play Store', url: 'https://play.google.com/store/apps/details?id=com.lokmastudio.android' }

@@ -8,7 +8,7 @@ juanpark80@gmail.com | juanpark.github.io | linkedin.com/in/juanpark80
 
 ## 프로필
 
-운영 중인 서비스를 끝까지 책임지는 백엔드·인프라 엔지니어입니다. 현재 웹툰 플랫폼 Lokma를 단독으로 맡아 레거시 PHP/Drupal 백엔드를 Spring Boot로 재구축하고 iOS/Android 앱과 클라우드 인프라를 함께 운영하고 있습니다. 무중단 운영을 유지하며 인프라 비용을 39% 절감했습니다. 신규 기능도 중요하지만 서비스 안정성과 운영 효율을 우선합니다.
+백엔드·인프라 엔지니어입니다. 웹툰 플랫폼 Lokma를 2026년 12월 서비스 종료 시점까지 단독으로 맡아 레거시 PHP/Drupal 백엔드를 Spring Boot로 재구축하고 iOS/Android 앱과 클라우드 인프라를 함께 운영했습니다. 무중단 운영을 유지하며 인프라 비용을 39% 절감했습니다. 신규 기능도 중요하지만 서비스 안정성과 운영 효율을 우선합니다.
 
 최근에는 기업 고객을 위한 슬랙 기반 AI 도구를 Python/FastAPI로 개발하며 RAG 파이프라인과 MCP 서버를 직접 구현했습니다. Terraform/Ansible로 인프라를 코드화하고 Docker/Kubernetes 환경에서 CI/CD를 운영합니다.
 
@@ -31,14 +31,14 @@ juanpark80@gmail.com | juanpark.github.io | linkedin.com/in/juanpark80
 ## 경력
 
 ### Lokma Studio — 플랫폼 엔지니어 (Platform Engineer)
-*2025.06 – 현재 | 원격 근무*
+*2025.06 – 2026.12 (서비스 종료) | 원격 근무*
 
 iOS/Android 웹툰 플랫폼의 프로덕션 운영 전반 단독 담당
 
-- **백엔드:** 레거시 PHP/Drupal을 대체하는 43개 엔드포인트 Spring Boot API를 Cloud Run에 구축
-- **모바일:** 두 앱을 신규 API로 마이그레이션 (Strangler Fig). 현재 출시 전 최종 테스트 단계
-- **어드민:** 남은 Drupal 어드민을 걷어낼 React/TypeScript 어드민 구축 중
-- **비용:** 인프라 비용 39% 절감 ($570 → $347/월), Drupal 제거 후 $111/월 목표
+- **백엔드:** 두 앱이 쓰던 레거시 PHP/Drupal API를 43개 엔드포인트 Spring Boot API로 재구축해 Cloud Run에서 운영
+- **모바일:** 두 앱을 신규 API로 단계적으로 마이그레이션 (Strangler Fig)하고 2026년 8월 양대 스토어에 정식 출시
+- **어드민:** React/TypeScript 어드민을 구축해 Drupal에서 하던 운영 업무 일부를 이전
+- **비용:** 인프라 비용 39% 절감 ($570 → $347/월)
 - **안정성:** iOS 결제 모듈 복구, Kubernetes 존 설정 오류로 인한 장애 진단·해결
 
 **기술 스택:** Java, Spring Boot, Flutter, React, TypeScript, MySQL, GCP(Cloud Run, Cloud SQL, GKE), Cloudflare, Firebase
