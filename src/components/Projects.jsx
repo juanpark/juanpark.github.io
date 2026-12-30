@@ -15,7 +15,7 @@ const professional = [
         'Rebuilt the legacy PHP/Drupal API behind both apps as a 43-endpoint Spring Boot API on Cloud Run',
         'Migrated both mobile apps to it in stages (Strangler Fig) and released them on both stores in August 2026',
         'Built a React/TypeScript admin and moved part of daily operations off Drupal',
-        'Cut infrastructure cost 39% (from $570 to $347/mo)',
+        'Cut infrastructure cost 39%',
         'Restored the iOS payment module and resolved a production outage from a Kubernetes zone misconfig',
       ],
       tech: ['Java', 'Spring Boot', 'Flutter', 'React', 'TypeScript', 'MySQL', 'GCP Cloud Run', 'Cloud SQL', 'GKE', 'Cloudflare', 'Firebase'],

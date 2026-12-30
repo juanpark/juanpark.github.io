@@ -35,7 +35,7 @@ Sole engineer on an iOS/Android webtoon platform.
 - **Backend:** Rebuilt the legacy PHP/Drupal API behind both apps as a 43-endpoint Spring Boot API on Cloud Run
 - **Mobile:** Migrated both apps to the new API in stages (Strangler Fig) and released them on the App Store and Google Play in August 2026
 - **Admin:** Built a React/TypeScript admin and moved part of daily operations off Drupal
-- **Cost:** Cut infrastructure cost 39% (from $570 to $347/mo)
+- **Cost:** Cut infrastructure cost 39%
 - **Reliability:** Restored the iOS payment module and resolved a production outage from a Kubernetes zone misconfig
 
 **Tech:** Java, Spring Boot, Flutter, React, TypeScript, MySQL, GCP (Cloud Run, Cloud SQL, GKE), Cloudflare, Firebase

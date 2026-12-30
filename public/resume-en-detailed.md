@@ -44,7 +44,7 @@ Sole engineer on a webtoon platform serving iOS and Android users, through an or
   - UUID → Numeric ID conversion, JSON:API → flat JSON parsing
   - Ran both systems side by side during the move, with zero downtime
 - **Admin rebuild:** Built a React/TypeScript admin console (Vite, Tailwind, Shadcn) and moved part of daily operations off the Drupal admin
-- **Infrastructure optimization:** Reduced cloud costs from $570/mo to $347/mo (39% reduction)
+- **Infrastructure optimization:** Reduced cloud costs by 39%
   - Cloud SQL right-sizing (2 vCPU → 1 vCPU, 200GB → 50GB), deleted unused Redis
   - Vendor audit: canceled SendGrid Marketing ($50/mo), downgraded Zendesk ($44/mo saved)
 - **iOS app recovery:** Restored payment module and resolved dependency conflicts (v1.2.8, v1.2.9)
